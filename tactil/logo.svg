@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" fill="none" role="img" aria-label="TACTIL">
+  <rect width="260" height="64" rx="14" fill="#0C0D0F" />
+  <rect x="0.75" y="0.75" width="258.5" height="62.5" rx="13.25" stroke="#F2F0EB" stroke-opacity="0.12" stroke-width="1.5" />
+  <g transform="translate(32, 8)">
+    <!-- CNC Machined Keycap-Grid Monogram -->
+    <g>
+      <rect x="3" y="3" width="42" height="42" rx="9" stroke="#F2F0EB" stroke-width="2.4" />
+      <rect x="9.5" y="8" width="29" height="27" rx="5.5" stroke="#F2F0EB" stroke-width="1.8" stroke-opacity="0.88" />
+      <line x1="19.5" y1="29.2" x2="28.5" y2="29.2" stroke="#F2F0EB" stroke-width="1.7" stroke-linecap="round" stroke-opacity="0.65" />
+      <line x1="13" y1="39.5" x2="35" y2="39.5" stroke="#F2F0EB" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.4" />
+      <!-- Signal Vermilion precision tactile actuation stem -->
+      <circle cx="24" cy="20.5" r="4.2" fill="#FF4D1C" />
+    </g>
+
+    <!-- Industrial Geometric Wordmark: TACTIL -->
+    <g transform="translate(60, 0)" fill="#F2F0EB">
+      <path d="M0 14H18V17.2H10.6V34H7.4V17.2H0V14Z" />
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M28.4 14H32L39.4 34H35.8L34.2 29.4H26.2L24.6 34H21L28.4 14ZM30.2 18.2L27.3 26.4H33.1L30.2 18.2Z" />
+      <path d="M54.2 13.8C58.3 13.8 61.3 15.8 62.6 19.1L59.4 20.4C58.5 18.2 56.7 16.9 54.2 16.9C50.3 16.9 47.9 19.8 47.9 24C47.9 28.2 50.3 31.1 54.2 31.1C56.7 31.1 58.6 29.8 59.5 27.5L62.7 28.8C61.3 32.2 58.3 34.2 54.2 34.2C48.4 34.2 44.5 29.9 44.5 24C44.5 18.1 48.4 13.8 54.2 13.8Z" />
+      <path d="M66.5 14H84.5V17.2H77.1V34H73.9V17.2H66.5V14Z" />
+      <path d="M90.5 14H93.7V34H90.5V14Z" />
+      <path d="M100.5 14H103.7V30.8H115.5V34H100.5V14Z" />
+    </g>
+
+    <!-- Precision Signal Vermilion hardware index mark -->
+    <rect x="182" y="29.6" width="4.4" height="4.4" rx="1" fill="#FF4D1C" />
+  </g>
+</svg>
