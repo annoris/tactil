@@ -9,13 +9,13 @@
 </p>
 
 <p align="center">
-  <a href="https://annoris.github.io/tactil/">
-    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Launch%20Live%20Interactive%203D%20Experience-%E2%86%92%20annoris.github.io%2Ftactil-FF4D1C?style=for-the-badge&labelColor=0C0D0F" alt="Launch Live Interactive 3D Experience" />
+  <a href="https://annorisfdez.github.io/tactil/">
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Launch%20Live%20Interactive%203D%20Experience-%E2%86%92%20annorisfdez.github.io%2Ftactil-FF4D1C?style=for-the-badge&labelColor=0C0D0F" alt="Launch Live Interactive 3D Experience" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://annoris.github.io/tactil/"><img src="https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-FF4D1C?style=flat-square&logo=githubpages&logoColor=white" alt="Live Demo" /></a>
+  <a href="https://annorisfdez.github.io/tactil/"><img src="https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-FF4D1C?style=flat-square&logo=githubpages&logoColor=white" alt="Live Demo" /></a>
   <img src="https://img.shields.io/badge/Next.js-15.4-0C0D0F?style=flat-square&logo=nextdotjs&logoColor=F2F0EB" alt="Next.js 15" />
   <img src="https://img.shields.io/badge/React-19-0C0D0F?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
   <img src="https://img.shields.io/badge/WebGL-Three.js%20%2B%20R3F%20%2B%20Drei-1D2028?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js & R3F" />
@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  <a href="https://annoris.github.io/tactil/"><strong>🚀 Launch Live Interactive 3D Experience → https://annoris.github.io/tactil/</strong></a>
+  <a href="https://annorisfdez.github.io/tactil/"><strong>🚀 Launch Live Interactive 3D Experience → https://annorisfdez.github.io/tactil/</strong></a>
 </p>
 
 ---
@@ -114,5 +114,5 @@ See [`ARCHITECTURE.md`](./ARCHITECTURE.md) for the full breakdown of the two-bra
 ---
 
 <p align="center">
-  Crafted with precision · <a href="https://annoris.github.io/tactil/">Explore TACTIL M75 Live</a>
+  Crafted with precision · <a href="https://annorisfdez.github.io/tactil/">Explore TACTIL M75 Live</a>
 </p>
