@@ -1,118 +1,143 @@
-<p align="center">
-  <img src="tactil/logo.svg" alt="TACTIL — Precision CNC Mechanical Keyboard" width="280" />
-</p>
+<div align="center">
+  <img src="./tactil/logo.svg" alt="TACTIL M75 Logo" width="260" />
 
-<h1 align="center">TACTIL M75</h1>
+  <h1>TACTIL M75 — Interactive 3D CNC Mechanical Keyboard Showcase</h1>
 
-<p align="center">
-  <strong>Interactive 3D WebGL CNC Mechanical Keyboard Flagship &amp; Real-Time Acoustic Switch Studio — Built with Next.js 15, React 19, Three.js &amp; GSAP</strong>
-</p>
+  <p>
+    <strong>An interactive 3D WebGL flagship for a CNC-milled 6063 aluminum 75% mechanical keyboard, featuring real-time switch acoustics, six studio PBT finishes, and a reservation configurator powered by Next.js 15, React 19, Three.js, and GSAP.</strong>
+  </p>
 
-<p align="center">
+  <p>
+    <a href="https://annorisfdez.github.io/tactil/">
+      <img src="https://img.shields.io/badge/Live%20Demo-annorisfdez.github.io%2Ftactil-FF4D1C?style=for-the-badge&labelColor=0C0D0F" alt="Live Demo" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/annorisfdez/tactil">
+      <img src="https://img.shields.io/badge/GitHub-annorisfdez%2Ftactil-F2F0EB?style=for-the-badge&labelColor=0C0D0F" alt="GitHub Repository" />
+    </a>
+  </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/Next.js-15.4-0C0D0F?style=for-the-badge&logo=nextdotjs&logoColor=F2F0EB" alt="Next.js 15.4" />
+    <img src="https://img.shields.io/badge/React-19-0C0D0F?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React 19" />
+    <img src="https://img.shields.io/badge/Three.js-R3F%20%2B%20Drei-1D2028?style=for-the-badge&logo=threedotjs&logoColor=FFFFFF" alt="Three.js & R3F" />
+    <img src="https://img.shields.io/badge/GSAP-3.13-0C0D0F?style=for-the-badge&logo=greensock&logoColor=88CE02" alt="GSAP 3.13" />
+    <img src="https://img.shields.io/badge/Playwright%20QA-1440px%20%26%20390px-22D3EE?style=for-the-badge&labelColor=0C0D0F" alt="Playwright QA" />
+  </p>
+</div>
+
+---
+
+<div align="center">
   <a href="https://annorisfdez.github.io/tactil/">
-    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Launch%20Live%20Interactive%203D%20Experience-%E2%86%92%20annorisfdez.github.io%2Ftactil-FF4D1C?style=for-the-badge&labelColor=0C0D0F" alt="Launch Live Interactive 3D Experience" />
+    <img src="./tactil/tactil-demo.gif" alt="TACTIL M75 interactive 3D mechanical keyboard walkthrough" width="100%" />
   </a>
-</p>
-
-<p align="center">
-  <a href="https://annorisfdez.github.io/tactil/"><img src="https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-FF4D1C?style=flat-square&logo=githubpages&logoColor=white" alt="Live Demo" /></a>
-  <img src="https://img.shields.io/badge/Next.js-15.4-0C0D0F?style=flat-square&logo=nextdotjs&logoColor=F2F0EB" alt="Next.js 15" />
-  <img src="https://img.shields.io/badge/React-19-0C0D0F?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
-  <img src="https://img.shields.io/badge/WebGL-Three.js%20%2B%20R3F%20%2B%20Drei-1D2028?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js & R3F" />
-  <img src="https://img.shields.io/badge/Motion-GSAP%203.13-0C0D0F?style=flat-square&logo=greensock&logoColor=88CE02" alt="GSAP 3.13" />
-  <img src="https://img.shields.io/badge/QA%20Verified-Playwright%201440px%20%26%20390px-22D3EE?style=flat-square" alt="Playwright Verified" />
-</p>
-
-<p align="center">
-  <a href="https://annorisfdez.github.io/tactil/"><strong>🚀 Launch Live Interactive 3D Experience → https://annorisfdez.github.io/tactil/</strong></a>
-</p>
+  <br />
+  <sub><em>Live 3D WebGL walkthrough — <a href="https://annorisfdez.github.io/tactil/">explore TACTIL M75 interactively</a>.</em></sub>
+</div>
 
 ---
 
-## Live Motion Preview
+## What It Does
 
-<p align="center">
-  <img src="tactil/tactil-demo.gif" alt="TACTIL M75 Interactive 3D Keyboard Walkthrough — Hero, Bento Architecture, Acoustic Switch Playground, Six Studio Finishes & Order Configurator" width="100%" />
-</p>
+**TACTIL M75** is an interactive 3D product flagship for a custom CNC-milled 6063 aluminum 75% mechanical keyboard with Poron acoustic dampening and a knurled solid brass rotary encoder. Visitors can inspect floating 3D keycaps under HDRI studio lighting, press four distinct animated mechanical switch modules with real multi-sample audio, swap six double-shot PBT finishes live on the chassis, and configure a serialized Batch 01 reservation.
 
 ---
 
-## Why I Built This
+## What Problem It Solves
 
-Most hardware product pages treat industrial design like a flat lookbook—static studio renders stacked above bullet points that tell you a keyboard sounds "thocky" without ever letting you press a switch or inspect the chassis from an angle.
-
-When designing the digital flagship for **TACTIL M75** — a CNC-milled 6063 aluminum 75% mechanical keyboard with multi-layer Poron acoustic dampening and a knurled solid brass rotary encoder — I wanted visitors to *interact* with the hardware directly in the browser:
-
-1. **Real-Time 3D WebGL Product Stage.** Powered by Three.js, React Three Fiber, and Drei with HDRI studio lighting (`blue-studio.hdr`), custom `.gltf` keyboard/switch/keycap rigs, UV-mapped double-shot PBT textures, and pointer-driven parallax choreography.
-2. **Live Acoustic Switch Playground.** Four interactive 3D mechanical switch modules (**Vermilion Linear**, **Obsidian Tactile**, **Titanium Clicky**, **Graphite Heavy**) with animated stem travel and multi-sample recorded keystroke audio on every press.
-3. **Instant Six-Finish PBT Configurator.** Swap all six studio keycap colorways (**Signal 01**, **Braun 68**, **Tokyo Red**, **Kyoto Dusk**, **Quartz 75**, **Studio Matte**) and synchronized rotary encoder anodized finishes directly on the live 3D keyboard canvas—then reserve a serialized Batch 01 unit via the interactive configurator modal.
-
-Everything ships as a **zero-backend static Next.js export** on GitHub Pages under `/tactil/` with deterministic asset prefixing and Playwright-verified rendering across desktop (`1440×900`) and mobile (`390×844`) viewports.
+Most hardware landing pages present industrial design like a flat brochure — static renders stacked over copy that claims a keyboard feels great and sounds crisp without ever letting visitors hear a switch or rotate a finish. **TACTIL M75** solves this by placing real-time WebGL hardware, tactile spring-actuated switch audio, and instant colorway switching directly inside the browser with zero backend servers.
 
 ---
 
-## Visual Walkthrough (Live Screenshots)
+## Who It's For
 
-All six screenshots below were captured directly from the verified `/tactil/` production export via Playwright with hardware-accelerated WebGL.
-
-### 1. 3D WebGL Hero Stage — Floating Keycaps & Machined 6063 Aluminum
-<p align="center">
-  <img src="tactil/01-hero-3d-keyboard.png" alt="TACTIL M75 3D WebGL Hero Stage" width="100%" />
-</p>
-
-### 2. Engineered to the Micron — Hardware Architecture Bento Grid
-<p align="center">
-  <img src="tactil/02-bento-architecture.png" alt="TACTIL M75 Hardware Architecture Bento Grid" width="100%" />
-</p>
-
-### 3. Acoustic Switch Playground — 4 Interactive 3D Switch Modules with Real Audio
-<p align="center">
-  <img src="tactil/03-switch-playground.png" alt="TACTIL M75 Acoustic Switch Playground" width="100%" />
-</p>
-
-### 4. Six Studio Finishes — Live 3D Double-Shot PBT Keycap & Encoder Switcher
-<p align="center">
-  <img src="tactil/04-color-changer-3d.png" alt="TACTIL M75 Six Studio Finishes 3D Configurator" width="100%" />
-</p>
-
-### 5. Serialized Batch 01 — Interactive Reservation & Order Configurator Modal
-<p align="center">
-  <img src="tactil/05-order-configurator.png" alt="TACTIL M75 Configure and Reserve Modal" width="100%" />
-</p>
-
-### 6. Mobile Responsive Experience (`390×844`)
-<p align="center">
-  <img src="tactil/06-mobile-responsive.png" alt="TACTIL M75 Mobile Responsive Experience" width="380" />
-</p>
+- **Hardware brands and industrial designers** launching tactile products that benefit from interactive 3D inspection and audio demos.
+- **Mechanical keyboard enthusiasts** exploring switch sound profiles (**Linear**, **Tactile**, **Clicky**, **Heavy**) and curated PBT colorways.
+- **Frontend and 3D engineers** studying **Next.js 15 static exports**, **React Three Fiber** HDRI staging, UV texture swapping, and **GSAP** hardware choreography.
 
 ---
 
-## Feature Breakdown
+## Key Features
 
-| Module | Engineering Highlights |
+- **Real-Time 3D WebGL Hero Stage:** Custom `keyboard.gltf` chassis rig plus 9 floating `keycap.gltf` meshes lit with `blue-studio.hdr` IBL reflections, warm/cool rim lighting, and pointer-driven parallax.
+- **Hardware Architecture Bento Grid:** Six-column editorial layout detailing CNC 6063 Unibody machining, custom acoustic switches, hot-swap gasket mounting, and the knurled brass encoder & OLED display.
+- **Acoustic Switch Playground:** Four independent 3D `switch.gltf` canvases (**Vermilion Linear**, **Obsidian Tactile**, **Titanium Clicky**, **Graphite Heavy**) with spring-actuated GSAP stem compression and randomized 3-sample recorded audio playback.
+- **Six Studio Finishes 3D Switcher:** Live UV texture swapping across **Signal 01**, **Braun 68**, **Tokyo Red**, **Kyoto Dusk**, **Quartz 75**, and **Studio Matte** with synchronized anodized rotary knob materials.
+- **Reservation Configurator Modal:** Accessible Radix Dialog flow for selecting finish, switch profile, quantity, and confirmation email with local routing to `/success`.
+- **Variable Industrial Typography:** Uses `Roboto Flex` (`wdth`, `slnt`, `opsz` axes) paired with crisp monospace eyebrow marks on Warm Industrial Stone (`#F2F0EB`), Anodized Obsidian (`#0C0D0F`), and Signal Vermilion (`#FF4D1C`).
+
+---
+
+## Tech Stack
+
+| Layer | Technology |
 | :--- | :--- |
-| **Hero 3D Stage** | Custom `keyboard.gltf` rig + 9 floating `keycap.gltf` meshes with individual UV textures, `blue-studio.hdr` IBL environment, warm/cool rim lighting, and GSAP scroll + pointer choreography. |
-| **Architecture Bento** | Editorial 6-column responsive bento grid highlighting CNC 6063 Unibody, Custom Acoustic Switches, Hot-Swap Gasket Mount, and Knurled Brass Encoder & OLED telemetry. |
-| **Acoustic Switch Lab** | 4 independent 3D `switch.gltf` canvases with spring-actuated GSAP stem compression and randomized 3-sample audio playback (`red`, `brown`, `blue`, `black` profiles). |
-| **Studio Finishes Switcher** | Live UV texture swapping across 6 PBT colorways (`Signal 01`, `Braun 68`, `Tokyo Red`, `Kyoto Dusk`, `Quartz 75`, `Studio Matte`) plus synchronized anodized rotary knob materials and animated GSAP keyboard entrance. |
-| **Reservation Configurator** | Accessible Radix Dialog modal (`@radix-ui/react-dialog`) for selecting finish, switch profile, quantity, and dispatch email with instant reservation confirmation routing (`/success`). |
+| **Framework** | Next.js 15.4 (Static Export), React 19 |
+| **3D Graphics & Lighting** | Three.js, React Three Fiber, Drei, HDRI (`blue-studio.hdr`), `.gltf` Rigs |
+| **Motion & Physics** | GSAP 3.13 (scroll, pointer parallax, spring stem travel) |
+| **UI & Components** | Tailwind CSS, Radix UI Dialog, Variable `Roboto Flex` |
+| **Audio** | Multi-sample recorded keystroke playback (4 switch profiles × 3 samples) |
+| **Hosting & QA** | GitHub Pages (`gh-pages` subpath `/tactil/`), Playwright (`1440px` & `390px`) |
 
 ---
 
-## Design System
+## Live Demo
 
-- **Surface & Canvas**: Warm Industrial Stone (`#F2F0EB`) paired with Anodized Obsidian (`#0C0D0F` → `#1D2028`) and CNC grid micro-overlays.
-- **Signature Accent**: Signal Vermilion (`#FF4D1C`) across hardware index marks, actuation stems, active finish borders, and primary CTAs.
-- **Typography**: Variable `Roboto Flex` (`wdth`, `slnt`, `opsz` axes) for kinetic slanted industrial display headlines paired with crisp technical monospace eyebrow labels.
+Explore the live 3D keyboard flagship here: **[https://annorisfdez.github.io/tactil/](https://annorisfdez.github.io/tactil/)**
 
----
-
-## Architecture & Deployment
-
-See [`ARCHITECTURE.md`](./ARCHITECTURE.md) for the full breakdown of the two-branch GitHub showcase topology (`main` + `gh-pages`), static subpath `/tactil/` asset prefixing, 3D WebGL scene structure, and Playwright verification gates.
+**What to try:**
+1. Sweep across the **3D hero stage** to inspect the floating keycaps and anodized aluminum chassis under HDRI reflections.
+2. Click each of the **four 3D switch modules** in the Acoustic Switch Playground to hear randomized multi-sample keystroke audio and see spring-actuated stem travel.
+3. Swap between all **six studio PBT finishes** and open the **Batch 01 Configurator** to reserve your custom build.
 
 ---
 
-<p align="center">
-  Crafted with precision · <a href="https://annorisfdez.github.io/tactil/">Explore TACTIL M75 Live</a>
-</p>
+## How to Install & Run Locally
+
+The `main` branch hosts this showcase and documentation, while `gh-pages` contains the compiled static Next.js production bundle.
+
+```bash
+git clone --branch gh-pages https://github.com/annorisfdez/tactil.git
+cd tactil
+npx serve .
+```
+
+Open `http://localhost:3000` in your browser to run the interactive 3D keyboard experience locally. For detailed architecture notes, see [`ARCHITECTURE.md`](./ARCHITECTURE.md).
+
+---
+
+## Key Screenshots
+
+| 3D WebGL Hero Stage (`1440×900`) | Hardware Architecture Bento Grid |
+| :---: | :---: |
+| <img src="./tactil/01-hero-3d-keyboard.png" alt="TACTIL M75 3D WebGL Hero Stage" width="420" /> | <img src="./tactil/02-bento-architecture.png" alt="TACTIL M75 Hardware Architecture Bento Grid" width="420" /> |
+
+| Acoustic Switch Playground | Six Studio Finishes 3D Switcher |
+| :---: | :---: |
+| <img src="./tactil/03-switch-playground.png" alt="TACTIL M75 Acoustic Switch Playground" width="420" /> | <img src="./tactil/04-color-changer-3d.png" alt="TACTIL M75 Six Studio Finishes 3D Configurator" width="420" /> |
+
+| Order Configurator Modal | Mobile Responsive View (`390×844`) |
+| :---: | :---: |
+| <img src="./tactil/05-order-configurator.png" alt="TACTIL M75 Order Configurator Modal" width="420" /> | <img src="./tactil/06-mobile-responsive.png" alt="TACTIL M75 Mobile Responsive View" width="220" /> |
+
+---
+
+## What I Learned Building It
+
+- **Realistic multi-canvas lighting on the web:** Pairing `blue-studio.hdr` IBL maps with directional warm/cool rim lights gives matte PBT and machined 6063 aluminum convincing physical depth.
+- **Tactile sound-to-motion synchronization:** Randomizing across three real audio recordings per switch type alongside immediate GSAP stem travel prevents robotic repetition.
+- **Dynamic UV texture swapping without geometry reload:** Updating keycap textures and knob material finishes in-place keeps all six colorways instantaneous inside React Three Fiber.
+- **Deterministic GitHub Pages subpath builds:** Configuring static Next.js export prefixing so `.gltf`, `.hdr`, audio, and route chunks resolve cleanly under `/tactil/`.
+
+---
+
+## Project Status & Future Improvements
+
+**Current status:** Live and Playwright-verified on GitHub Pages across desktop (`1440×900`) and mobile (`390×844`) viewports with zero backend dependencies.
+
+**Planned improvements:**
+- Free-orbit inspect mode with exploded-view gasket assembly animation.
+- Custom typing-test strip that triggers live 3D keycap presses and synchronized audio.
+- Additional anodized chassis case colors alongside the six PBT keycap sets.
+- Web Audio EQ preset toggle to compare desk mats and acoustic foam stacks.
